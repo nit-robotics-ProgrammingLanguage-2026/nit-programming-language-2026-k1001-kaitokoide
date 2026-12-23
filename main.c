@@ -33,7 +33,13 @@ Student data[18] = {
     int idx;
     if (scanf("%d", &idx) != 1) return 0;
 
-    /* TODO: idx が有効範囲 (0〜17) なら data[idx].id を、範囲外なら ERR を出力 */
-
+       if (0 <= idx && idx < 18)
+    {
+        printf("%d", data[idx].id);
+    }
+    else
+    {
+        printf("ERR");
+    }
     return 0;
 }
